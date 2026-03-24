@@ -219,8 +219,7 @@ public sealed class LinqExercises
             {
                 var course = UniversityData.Courses.FirstOrDefault(c => c.Id == e.CourseId);
                 return course != null ? course.Title : "Unknown Course";
-            })
-            .Select(g => $"Course: {g.Key}, Enrollment Count: {g.Count()}");
+            }).Select(g => $"Course: {g.Key}, Enrollment Count: {g.Count()}");
     }
 
     /// <summary>
@@ -242,8 +241,7 @@ public sealed class LinqExercises
             {
                 var course = UniversityData.Courses.FirstOrDefault(c => c.Id == e.CourseId);
                 return course != null ? course.Title : "Unknown Course";
-            })
-            .Select(g => $"Course: {g.Key}, Average Final Grade: {g:F2}");    
+            }).Select(g => $"Course: {g.Key}, Average Final Grade: {g:F2}");
     }
 
     /// <summary>
@@ -286,8 +284,7 @@ public sealed class LinqExercises
                 return $"Student: {s.FirstName} {s.LastName}, Highest Final Grade: {maxGrade:F2}";
             }
             return null;
-        })
-           .Where(result => result != null);
+        }).Where(result => result != null);
     }
 
     /// <summary>
@@ -313,8 +310,7 @@ public sealed class LinqExercises
                     return $"Student: {s.FirstName} {s.LastName}, Active Enrollments: {activeEnrollmentsCount}";
                 }
                 return null;
-            })
-            .Where(result => result != null);
+            }).Where(result => result != null);
     }
 
     /// <summary>
